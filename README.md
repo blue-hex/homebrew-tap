@@ -3,10 +3,12 @@
 Install [BloodQuery](https://github.com/blue-hex/bloodquery) on Apple Silicon macOS.
 
 ```sh
+brew tap blue-hex/tap
+brew trust --cask blue-hex/tap/bloodquery
 brew install --cask blue-hex/tap/bloodquery
 ```
 
-Open BloodQuery from Applications. Try editing a project name in the built-in SQLite demo.
+If your version of Homebrew predates `brew trust`, skip that line. Open BloodQuery from Applications. Try editing a project name in the built-in SQLite demo.
 
 ```sh
 brew update
