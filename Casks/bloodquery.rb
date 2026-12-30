@@ -1,6 +1,6 @@
 cask "bloodquery" do
-  version "0.1.3"
-  sha256 "b707783bdd9602de7764a6420bbb30648905b175bd7a1717100cb4ba83118bef"
+  version "0.2.0"
+  sha256 "849eb374698d53ed3a8fe2b6940a1df3ce62a88e8506b00e8e5781ed4483a27a"
 
   url "https://github.com/blue-hex/bloodquery/releases/download/v#{version}/BloodQuery-macOS-arm64.dmg"
   name "BloodQuery"
