@@ -17,4 +17,4 @@ brew upgrade --cask bloodquery
 brew uninstall --cask bloodquery
 ```
 
-The cask tracks the signed and notarized macOS preview. For each release, update the version and SHA-256 in Casks/bloodquery.rb and verify the archive with brew fetch before publishing.
+The cask tracks the signed and notarized macOS preview. For each release, update the version and SHA-256 in Casks/bloodquery.rb and verify the DMG with brew fetch before publishing.
